@@ -1,9 +1,9 @@
 {
-    "version": "1.5.5",
-    "release_date": "2026-11-19",
+    "version": "1.5.6",
+    "release_date": "2026-12-02",
     "download_url": "https://raw.githubusercontent.com/azkiabenington/tembak-jar-releases/main/Tembak_JAR_Patch.exe",
     "download_url_sync": "https://raw.githubusercontent.com/azkiabenington/tembak-jar-releases/main/Tembak_JAR_Sync_Patch.exe",
-    "sha256": "5590c88edb187f23537ce1057141e749a7166df301da92f7e1a850ac9806bdbc",
-    "changelog": "Versi 1.5.5:\n- Fix tinggi dropdown Pilih Lokasi yang melebar penuh dari atas ke bawah layar pada Windows Visual Styles (ComCtl32 v6)\n- Menetapkan IntegralHeight = false, MaxDropDownItems = 9, DropDownHeight = 256, DropDownWidth = 390, CB_SETMINVISIBLE, serta dynamic Win32 SetWindowPos clamp saat mengetik/membuka dropdown",
+    "sha256": "edf7d0c45d8ecfb266c8beb8b65344f568eb1d6eeaa745930ad18d6aa4cc706e",
+    "changelog": "Versi 1.5.6:\n- Menambahkan retry background cleanup file *.old di OtaUpdater.CleanupOldFiles agar binary bundle lama (456 MB) yang sempat ter-lock saat proses restart otomatis terhapus bersih",
     "mandatory": false
 }
